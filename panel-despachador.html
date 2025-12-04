@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Panel Despachador</title>
+</head>
+<body>
+
+<header>
+    <h1>Panel Despachador</h1>
+    <nav>
+        <a href="panel-despachador.html">Registro</a>
+        <a href="historial-despachador.html">Historial</a>
+        <a href="index.html">Cerrar sesión</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Registro de Entrega</h2>
+
+    <form id="formDespacho">
+        <label>Factura actual:</label>
+        <input type="text" id="facturaActual" readonly>
+
+        <label>Cliente:</label>
+        <input type="text" id="clienteActual" readonly>
+
+        <label>Estado:</label>
+        <label><input type="radio" name="estado" value="Entregado" checked> Entregado</label>
+        <label><input type="radio" name="estado" value="Anulado"> Anulado</label>
+        <label><input type="radio" name="estado" value="Reprogramado"> Reprogramado</label>
+
+        <label>Observaciones:</label>
+        <input type="text" id="observaciones" placeholder="Es obligatorio si Anulado o Reprogramado">
+
+        <button type="button" id="btnGuardarEntrega">Guardar entrega</button>
+    </form>
+</main>
+
+<footer>© 2025 Labocer S.A.</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Panel Vendedor</title>
+</head>
+<body>
+
+<header>
+    <h1>Panel Vendedor</h1>
+    <nav>
+        <a href="panel-vendedor.html">Registro</a>
+        <a href="historial-vendedor.html">Historial</a>
+        <a href="index.html">Cerrar sesión</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Registro de Pedido</h2>
+
+    <form id="formVendedor">
+
+        <h3>Datos del Cliente</h3>
+        <input type="text" id="clienteNombre" placeholder="Nombre o Razón Social">
+        <input type="text" id="clienteDireccion" placeholder="Dirección">
+        <input type="text" id="clienteTelefono" placeholder="Teléfono">
+        <input type="text" id="clienteRuc" placeholder="DNI o RUC">
+
+        <hr>
+        <h3>Productos</h3>
+
+        <div id="contenedorProductos">
+            <div class="productoItem">
+                <input type="text" class="prodNombre" placeholder="Nombre del producto">
+                <input type="number" class="prodCantidad" placeholder="Cantidad">
+            </div>
+        </div>
+
+        <button type="button" id="btnAgregarProducto">Agregar Producto</button>
+        <br><br>
+
+        <button type="button" id="btnGenerarPedido">Generar Pedido</button>
+
+    </form>
+</main>
+
+<footer>© 2025 Labocer S.A.</footer>
+<script src="app.js"></script>
+</body>
+</html>
