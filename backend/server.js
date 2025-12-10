@@ -9,7 +9,7 @@ const port = 3000;
 
 // Configuración de CORS: Permite la comunicación entre el frontend (Apache/puerto 80) y el backend (Node.js/puerto 3000)
 app.use(cors({
-    origin: ['http://localhost', 'http://127.0.0.1'], 
+    origin: ['http://localhost', 'http://127.0.0.1','http://192.168.215.171','http://10.227.247.207'], 
     credentials: true // Crucial para que las cookies de sesión funcionen correctamente
 }));
 
